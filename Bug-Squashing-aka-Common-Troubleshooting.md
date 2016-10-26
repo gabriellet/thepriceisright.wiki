@@ -12,3 +12,5 @@ Sometimes weird things happen in development. So far we've run into a lot. Here 
     * Solution: Django name spacing is weird. Just put static files in global `/static/` directory. 
 * Problem: "Reverse_match() found zero patterns" error at runtime.
     * Solution: URLs need to be named in the main `urls.py`
+* Problem: Django can't use return from `aggregate()` in calculation?
+    * Solution: Aggregates return dictionaries not values.
