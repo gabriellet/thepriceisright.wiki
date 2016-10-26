@@ -1,0 +1,12 @@
+Sometimes weird things happen in development. So far we've run into a lot. Here are issues we had and how we eventually fixed them. (These made for great "duh!" moments.)
+
+* Problem: Database attributes not updated after changes made in Python code.
+    * Solution: Either make sure to use `save()` or `update()`.
+* Problem: Variables weirdly not evaluated when rendering views.
+    * Solution: Try putting them in double brackets `{{ like this }}`.
+* Problem: Urls not correctly formed.
+    * Solution: Check brackets like `{% these %}`
+* Problem: Dividing magically returns zero. Always. 
+    * Solution: PYTHON INTEGER DIVISION IS STUPID. Try using a float. Cry at lack of typing.
+* Problem: CSS files/other static files not found.
+    * Solution: Django name spacing is weird. Just put static files in global `/static/` directory. 
