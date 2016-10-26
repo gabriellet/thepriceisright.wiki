@@ -25,4 +25,6 @@ git checkout master
 where `#######` is the particular commit you want to tag with that version.  
 (From a helpful [stackoverflow article](http://stackoverflow.com/questions/4404172/how-to-tag-an-older-commit-in-git).)  
   
-To see all current versions, use `git tag -l` or simply `git tag`.
+To see all current versions, use `git tag -l` or simply `git tag`.  
+  
+See also: [Git Tagging Basics](https://git-scm.com/book/en/v2/Git-Basics-Tagging)
