@@ -10,3 +10,5 @@ Sometimes weird things happen in development. So far we've run into a lot. Here 
     * Solution: PYTHON INTEGER DIVISION IS STUPID. Try using a float. Cry at lack of typing.
 * Problem: CSS files/other static files not found.
     * Solution: Django name spacing is weird. Just put static files in global `/static/` directory. 
+* Problem: "Reverse_match() found zero patterns" error at runtime.
+    * Solution: URLs need to be named in the main `urls.py`
