@@ -15,4 +15,4 @@ Sometimes weird things happen in development. So far we've run into a lot. Here 
 * Problem: Django can't use return from `aggregate()` in calculation?
     * Solution: Aggregates return dictionaries not values.
 * Problem: BRANCH NOT SHOWING AUGH
-    * Solution: git push origin <branch_name>
+    * Solution: `git push origin <branch_name>` (See [here](https://git-scm.com/book/ch3-5.html) for details.)
