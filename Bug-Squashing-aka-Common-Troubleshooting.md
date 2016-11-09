@@ -14,3 +14,5 @@ Sometimes weird things happen in development. So far we've run into a lot. Here 
     * Solution: URLs need to be named in the main `urls.py`
 * Problem: Django can't use return from `aggregate()` in calculation?
     * Solution: Aggregates return dictionaries not values.
+* Problem: BRANCH NOT SHOWING AUGH
+    * Solution: git push origin <branch_name>
