@@ -1,4 +1,4 @@
-# Equivalence Partitions that we need to test:
+# Equivalence Partitions:
 
 ### Order Quantity
 1. When customer inputs 0 as an order quantity
@@ -7,8 +7,8 @@
 4. Integer overflow, if customer inputs 99999999999999 or -999999999999, handle overflow errors
 5. Strings: Django automatically converts strings into numbers, so entering "abc" as an order quantity is acceptable. Test inputs to handle string errors.
 
-### JSON api responses
-1. Test against null api responses: When the exchange simulator fails, it sends us a null string as a JSON response -- Our system needs to handle null api's 
+### API responses
+1. Test against null API responses: When the exchange simulator fails, it returns a null string instead of a JSON response. Our system needs to handle this. 
 
 
 ### Outputs
