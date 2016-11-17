@@ -1,4 +1,4 @@
-# Equivalence Partitions:
+# Equivalence Partitions
 
 ### Order Quantity
 1. When customer inputs 0 as an order quantity
